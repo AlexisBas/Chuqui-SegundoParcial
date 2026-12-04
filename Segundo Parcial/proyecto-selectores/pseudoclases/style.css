@@ -1,0 +1,16 @@
+li:first-child{
+color: aqua;
+}
+li:last-child{
+    color: lawngreen;
+}
+li:nth-child(3){
+    color:blue;
+}
+
+button:active{
+    color:rebeccapurple;
+}
+input:focus{
+    background-color:aquamarine;
+}

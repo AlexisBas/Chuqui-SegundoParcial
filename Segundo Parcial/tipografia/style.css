@@ -1,0 +1,33 @@
+.decoracion-texto {
+    text-decoration: underline;
+}
+
+.familia {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.fuente {
+    font-style: ;
+}
+
+.grosor {
+    font-weight: 600;
+}
+
+.estilo {}
+
+.alineacion-texto {
+    left;
+}
+
+.transformacion {
+    text-trasnform: capitalize;
+}
+
+.altura {
+    line-height: 2.0;
+}
+
+.espacio {}
+
+.espacio-palabras {}

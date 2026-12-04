@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    background-color: #f1f5f9;
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    margin: 30px auto;
+}
+
+h1 {
+    color: #1e3a8a;
+    text-align: center;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #2563eb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+}
+
+.ingenieria-software ul li ul li:nth-child(2) {
+    color: red;
+}
+
+#estudiante1 td > ul li:nth-child(2) {
+    color: red;
+}
+
+#estudiante1 td > ul > li:nth-child(2) li {
+    color: black;
+}

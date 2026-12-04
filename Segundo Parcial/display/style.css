@@ -1,0 +1,26 @@
+.display-block div{
+    background-color: blueviolet;
+    margin: 6px 0;
+    color: aliceblue;
+    display: inline-block; 
+    height: 100px;
+    width: 100px;
+}
+
+.static div{
+    background-color:chocolate;
+    margin: 6px 0;
+    color: aliceblue;
+    display: inline-block; 
+    height: 100px;
+    width: 100px;
+    position:static;
+    left:-50px;
+    top : 15px;
+}
+
+.elemento8{
+    background-color: brown;
+    color: beige;
+    position: fixed ;
+}

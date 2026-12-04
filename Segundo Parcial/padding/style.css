@@ -1,0 +1,95 @@
+/* div{
+    border: 2px dashed;
+    text-align: center;
+    background-color: #3E6D9C;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-top: 15px;
+} 
+
+CON LOS ID
+#colores-primarios, #colores-secundarios{
+    text-align:center;
+    padding: 10px;
+}
+#colores-primarios{
+    background-color:black;
+    color: white;
+}
+
+#colores-primarios div:first-child{
+    background-color:blue;
+}
+
+#colores-primarios div:nth-child(2){
+    background-color:yellow;
+}
+
+#colores-primarios div:nth-child(3){
+    background-color:red;
+}
+
+#colores-secundarios{
+    background-color: gray;
+    color:white;
+}
+#colores-secundarios div:first-child{
+    background-color: green;
+}
+
+#colores-secundarios div:nth-child(2){
+    background-color: brown;
+}
+
+#colores-secundarios div:last-child{
+    background-color: orange;
+}
+
+#colores-primarios p, #colores-secundarios p{
+    margin: 0;
+} */ 
+
+/* Los dos contenedores */
+body > div > div {
+    text-align: center;
+    padding: 10px;
+}
+
+body > div > div:nth-of-type(1) {
+    background-color: black;
+    color: white;
+}
+body > div > div:nth-of-type(1)>  div:nth-of-type(1) {
+    background-color: blue;
+    color: white;
+}
+body > div > div:nth-of-type(1)>  div:nth-of-type(2) {
+    background-color: yellow;
+    color: white;
+}
+body > div > div:nth-of-type(1)>  div:nth-of-type(3) {
+    background-color: red;
+    color: white;
+}
+
+body > div > div:nth-of-type(2) {
+    background-color: gray;
+    color: white;
+}
+body > div > div:nth-of-type(2)>  div:nth-of-type(1) {
+    background-color: green;
+    color: white;
+}
+body > div > div:nth-of-type(2)>  div:nth-of-type(2) {
+    background-color: brown;
+    color: white;
+}
+body > div > div:nth-of-type(2)>  div:nth-of-type(3) {
+    background-color: orange;
+    color: white;
+}
+
+
+
+
+

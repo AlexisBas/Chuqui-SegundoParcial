@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión Académica</title>
+
+    <style>
+        #pagina {
+            font-family: Arial;
+            background-color: #f1f5f9;
+            margin: 0;
+        }
+
+        #contenedor {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        #titulo-principal {
+            color: #1e3a8a;
+            text-align: center;
+        }
+
+        .tarjeta {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .subtitulo {
+            color: #2563eb;
+        }
+
+        .tabla {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .encabezado {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 12px;
+        }
+
+        .celda {
+            padding: 12px;
+        }
+        .parrafo li{
+            color: #1e3a8a;
+        }
+    </style>
+</head>
+
+<body id="pagina">
+
+    <main id="contenedor">
+
+        <h1 id="titulo-principal">
+            Sistema de Gestión Académica
+        </h1>
+
+        <section id="carreras" class="ta">
+
+            <h2 class="subtitulo">Carreras universitarias</h2>
+
+            <ul>
+                <li>
+                    Ingeniería de Software
+                    <ul>
+                        <li>Programación
+                            <ul>
+                                <li>Programación Orientada a Objetos</li>
+                                <li>Desarrollo Web</li>
+                                <li>Aplicaciones Móviles</li>
+                            </ul>
+                        </li>
+                        <li>Arquitectura de Software</li>
+                        <li>Bases de Datos</li>
+                    </ul>
+                </li>
+
+                <li>
+                    Tecnologías de la Información
+                    <ul>
+                        <li>Redes
+                            <ul>
+                                <li>Redes LAN</li>
+                                <li>Redes WAN</li>
+                            </ul>
+                        </li>
+                        <li>Ciberseguridad</li>
+                        <li>Sistemas Operativos</li>
+                    </ul>
+                </li>
+
+                <li>
+                    Telecomunicaciones
+                    <ul>
+                        <li>Comunicaciones Digitales</li>
+                        <li>Antenas</li>
+                    </ul>
+                </li>
+            </ul>
+
+        </section>
+
+        <section id="estudiantes" class="tarjeta">
+
+            <h2 class="subtitulo">Registro de estudiantes</h2>
+
+            <table class="tabla">
+
+                <thead>
+                    <tr>
+                        <th class="encabezado">Estudiante</th>
+                        <th class="encabezado">Carrera</th>
+                        <th class="encabezado">Asignaturas</th>
+                        <th class="encabezado">Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td class="celda">
+                            <strong>Juan Pérez</strong>
+                            <p>Edad: 22 años</p>
+                        </td>
+
+                        <td class="celda">
+                            Ingeniería de Software
+                        </td>
+
+                        <td class="celda">
+                            <ul>
+                                <li>Arquitectura de Software</li>
+                                <li>Desarrollo Web
+                                    <ul>
+                                        <li>HTML</li>
+                                        <li>CSS</li>
+                                        <li>JavaScript</li>
+                                    </ul>
+                                </li>
+                                <li>Bases de Datos</li>
+                            </ul>
+                        </td>
+
+                        <td class="celda">
+                            <span>Activo</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="celda">
+                            <strong>María López</strong>
+                            <p>Edad: 21 años</p>
+                        </td>
+
+                        <td class="celda">
+                            Tecnologías de la Información
+                        </td>
+
+                        <td class="celda">
+                            <ul>
+                                <li>Redes
+                                    <ul>
+                                        <li>Modelo OSI</li>
+                                        <li>TCP/IP</li>
+                                    </ul>
+                                </li>
+                                <li>Ciberseguridad</li>
+                                <li>Sistemas Operativos</li>
+                            </ul>
+                        </td>
+
+                        <td class="celda">
+                            <span>Activo</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="celda">
+                            <strong>Carlos Sánchez</strong>
+                            <p>Edad: 23 años</p>
+                        </td>
+
+                        <td class="celda">
+                            Telecomunicaciones
+                        </td>
+
+                        <td class="celda">
+                            <ul>
+                                <li>Antenas</li>
+                                <li>Comunicaciones Digitales</li>
+                            </ul>
+                        </td>
+
+                        <td class="celda">
+                            <span>Inactivo</span>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </section>
+
+        <section id="planificacion" class="tarjeta">
+
+            <h2 class="subtitulo">Planificación académica</h2>
+
+            <table class="tabla">
+
+                <thead>
+                    <tr>
+                        <th class="encabezado">Unidad</th>
+                        <th class="encabezado">Contenidos</th>
+                        <th class="encabezado">Actividades</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="celda">
+                            Unidad 1
+                        </td>
+                        <td class="celda">
+                            Fundamentos de desarrollo web
+                        </td>
+                        <td class="celda">
+                            <ol>
+                                <li>Investigar HTML</li>
+                                <li>Investigar CSS
+                                    <ul>
+                                        <li>Sintaxis</li>
+                                        <li>Selectores</li>
+                                        <li>Propiedades</li>
+                                    </ul>
+                                </li>
+                                <li>Crear una página web</li>
+                            </ol>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="celda">
+                            Unidad 2
+                        </td>
+                        <td class="celda">
+                            Diseño de interfaces
+                        </td>
+                        <td class="celda">
+                            <ol>
+                                <li>Diseñar una interfaz</li>
+                                <li>Aplicar estilos
+                                    <ul>
+                                        <li>Colores</li>
+                                        <li class="parrafo">Tipografías</li>
+                                    </ul>
+                                </li>
+                                <li>Implementar responsive design</li>
+                            </ol>
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

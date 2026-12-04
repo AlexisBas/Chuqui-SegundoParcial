@@ -1,0 +1,66 @@
+body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqMweosKr20_1g8K86Y1X6EzA3hBvOOTkqzPoz_gzcw&s=10");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.fondo-color{
+    height: 200px;
+    background-color:aqua;
+}
+
+.fondo-imagen{
+   height: 200px;
+   background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJaK6akpM4HQJDi9xbvG4x5_ZVMymdH0Jmmfq7Y9aYpA&s=10); 
+   
+}
+
+.fondo-norepeat{
+    height: 400px;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI0lxCh-fPI3LMgfAQnahJi_4ei3G3rZ22q3tOF-0feA&s=10);
+    background-repeat: no-repeat;
+}
+
+.fondo-norepeatX{
+    height: 400px;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI0lxCh-fPI3LMgfAQnahJi_4ei3G3rZ22q3tOF-0feA&s=10);
+    background-repeat:repeat-x;
+}
+
+.fondo-norepeatY{
+    height: 400px;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI0lxCh-fPI3LMgfAQnahJi_4ei3G3rZ22q3tOF-0feA&s=10);
+    background-repeat: repeat-y;
+}
+
+.fondo-norepeats{
+    height: 800px;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvRPlWzR86Xg8pC8XAz_FTllGOta5N0-nDOMsPp96btw&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.fondo-posicion{
+    height: 800px;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvRPlWzR86Xg8pC8XAz_FTllGOta5N0-nDOMsPp96btw&s=10);
+    background-repeat: no-repeat;
+    background-position: center;  
+ } 
+ .fondo-attachment{
+      height: 300px;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvRPlWzR86Xg8pC8XAz_FTllGOta5N0-nDOMsPp96btw&s=10);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-attachment: fixed;
+ }
+
+ .fondo-total{
+      height: 300px;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvRPlWzR86Xg8pC8XAz_FTllGOta5N0-nDOMsPp96btw&s=10);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-attachment: fixed;
+ }
+ 

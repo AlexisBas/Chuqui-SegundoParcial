@@ -1,0 +1,37 @@
+/* =========================================
+   ESTILOS GENERALES
+   ========================================= */
+
+/* Selector universal */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Selector de etiqueta */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef1f7;
+  color: #333333;
+}
+
+header {
+  background-color: #13213f;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+footer {
+  background-color: #13213f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
